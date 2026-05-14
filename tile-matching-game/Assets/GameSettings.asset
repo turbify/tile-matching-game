@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e350eb28c48a53940898dc56cb6887db, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: 
+  _tileIcons:
+  - {fileID: 21300000, guid: 716adc2f2a1168b4da6a925090de1726, type: 3}
+  - {fileID: 21300000, guid: 7495e491098db634080b992436720131, type: 3}
+  - {fileID: 21300000, guid: 0ad9ae3c9d13919469ef2bdbdd29f316, type: 3}
+  - {fileID: 21300000, guid: 8dbf7ce755eba364dbaa1833f8417682, type: 3}
+  - {fileID: 21300000, guid: 402d6f1fe2c199c45ae7dcec84711fc1, type: 3}
+  - {fileID: 21300000, guid: b72a8e2c2a9edbd42b2f3ab4fe5539cc, type: 3}
+  - {fileID: 21300000, guid: e09b6fe7f975529409d2cc7d8e1ea286, type: 3}
+  - {fileID: 21300000, guid: f31f9d09ad5f9864fae96d8f92c56d7f, type: 3}
+  - {fileID: 21300000, guid: cc6ddddf450fe2f488c86b2a79f969c3, type: 3}
+  - {fileID: 21300000, guid: 6bddadad30c85f2459aa63f951755eb7, type: 3}
+  _layerCount: 3
+  _boardColumns: 8
+  _boardRows: 6
+  _tileWidth: 1
+  _tileHeight: 1.4
+  _layerOffset: 0.55
+  _layerYOffset: 0.6
+  _matchDelay: 0.3
